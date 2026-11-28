@@ -1,13 +1,13 @@
 {
-  "versionCode": 36,
-  "versionName": "0.1 release",
-  "tagName": "v0.1.0",
-  "title": "大不点 0.1 release",
-  "changelog": "· 全新应用图标，应用正式更名为「大不点」\n· 版本号调整为 0.1 release（versionCode 36）\n· 新增系统公告模块，支持启动提醒与历史公告查阅\n· 新增 GitHub Releases 应用内自动/手动检查更新、下载与 SHA-256 校验\n· 新增匿名去重使用人数与今日活跃统计模块（已接入线上统计服务）",
-  "apkName": "dabudian-0.1-release.apk",
-  "apkSize": 71198216,
-  "sha256": "2594c4f1b8a32a212edce99dea3f1ed765f12a74994c17ad980bdd97dd9ebb46",
-  "downloadUrl": "https://github.com/miaoliwen/dabudian-android/releases/download/v0.1.0/dabudian-0.1-release.apk",
-  "releasePageUrl": "https://github.com/miaoliwen/dabudian-android/releases/tag/v0.1.0",
+  "versionCode": 37,
+  "versionName": "0.1.1 release",
+  "tagName": "v0.1.1",
+  "title": "大不点 0.1.1 release",
+  "changelog": "· 新增校园路网图（RoadGraph），融合同校区实测与内置轨迹自动拓扑联网，沿真实道路 A* 串行点位与闭环补足，彻底消除跨建筑直线穿楼\n· 修复顺路绕行判定阈值与轨迹校准误偏问题，避免内置与导入路线在多点位或短里程下退化为缩比鬼影与直线连接\n· 优化无路网降级弯道过渡与 1 km 轨迹合成校准精度（versionCode 37）",
+  "apkName": "dabudian-0.1.1-release.apk",
+  "apkSize": 71214600,
+  "sha256": "8ff81d7bc44b39ede2a85166a86c6756adf3c5e4927f06dbdf0de6efd6b7d15e",
+  "downloadUrl": "https://github.com/miaoliwen/dabudian-android/releases/download/v0.1.1/dabudian-0.1.1-release.apk",
+  "releasePageUrl": "https://github.com/miaoliwen/dabudian-android/releases/tag/v0.1.1",
   "forceUpdate": false
 }
