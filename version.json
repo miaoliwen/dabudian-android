@@ -1,0 +1,13 @@
+{
+  "versionCode": 36,
+  "versionName": "0.1 release",
+  "tagName": "v0.1.0",
+  "title": "大不点 0.1 release",
+  "changelog": "· 全新应用图标，应用正式更名为「大不点」\n· 版本号调整为 0.1 release（versionCode 36）\n· 新增系统公告模块，支持启动提醒与历史公告查阅\n· 新增 GitHub Releases 应用内自动/手动检查更新、下载与 SHA-256 校验\n· 新增匿名去重使用人数与今日活跃统计模块",
+  "apkName": "dabudian-0.1-release.apk",
+  "apkSize": 71198216,
+  "sha256": "9491766215db141bb398eb4c2b61538eae024c9b9edb7a984957011fe087dcc6",
+  "downloadUrl": "https://github.com/miaoliwen/dabudian-android/releases/download/v0.1.0/dabudian-0.1-release.apk",
+  "releasePageUrl": "https://github.com/miaoliwen/dabudian-android/releases/tag/v0.1.0",
+  "forceUpdate": false
+}
