@@ -5,17 +5,17 @@
 ## 当前版本
 
 - **应用名称**：大不点
-- **版本号**：`0.1.1 release`（`versionCode 37`）
+- **版本号**：`2.0.0`（`versionCode 38`）
 - **包名**：`com.yg.xbudport`
 - **系统要求**：Android 8.0（API 26）及以上
-- **安装包**：[`dabudian-0.1.1-release.apk`](https://github.com/miaoliwen/dabudian-android/releases/download/v0.1.1/dabudian-0.1.1-release.apk)（71214600 B）
-- **APK SHA-256**：`8ff81d7bc44b39ede2a85166a86c6756adf3c5e4927f06dbdf0de6efd6b7d15e`
+- **安装包**：[`dabudian-2.0.0-release.apk`](https://github.com/miaoliwen/dabudian-android/releases/download/v2.0.0/dabudian-2.0.0-release.apk)（72215280 B）
+- **APK SHA-256**：`dd7864db60cc0e9c1d474216023c1ef74275b4f10e173b1ad3c0d5cdf1f6969d`
 - **签名证书 SHA-1**：`d6542c5e3f7a3657679d089aa951ae3032261f52`
 
 ## 安装说明
 
 ```bat
-adb install -r dabudian-0.1.1-release.apk
+adb install -r dabudian-2.0.0-release.apk
 ```
 
 或前往 [Releases 页面](https://github.com/miaoliwen/dabudian-android/releases/latest) 下载安装；已在应用内开启更新模块后，后续新版本会在 App 内自动提示下载与 SHA-256 校验安装。

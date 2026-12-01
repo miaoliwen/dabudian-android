@@ -1,2 +1,3 @@
+dd7864db60cc0e9c1d474216023c1ef74275b4f10e173b1ad3c0d5cdf1f6969d  dabudian-2.0.0-release.apk
 8ff81d7bc44b39ede2a85166a86c6756adf3c5e4927f06dbdf0de6efd6b7d15e  dabudian-0.1.1-release.apk
 2594c4f1b8a32a212edce99dea3f1ed765f12a74994c17ad980bdd97dd9ebb46  dabudian-0.1-release.apk
