@@ -1,13 +1,13 @@
 {
-  "versionCode": 38,
-  "versionName": "2.0.0",
-  "tagName": "v2.0.0",
-  "title": "大不点 2.0.0",
-  "changelog": "· 全新开屏页：深浅色自适应序列帧动画，开屏文字逐字擦除式入场\n· 认证流程精简，冷启动更快进入应用\n· 跑步面板状态持久化，切换页面不丢当前进度\n· 开发者选项收敛，统计服务连接稳定性修复（versionCode 38）",
-  "apkName": "dabudian-2.0.0-release.apk",
-  "apkSize": 72215280,
-  "sha256": "dd7864db60cc0e9c1d474216023c1ef74275b4f10e173b1ad3c0d5cdf1f6969d",
-  "downloadUrl": "https://github.com/miaoliwen/dabudian-android/releases/download/v2.0.0/dabudian-2.0.0-release.apk",
-  "releasePageUrl": "https://github.com/miaoliwen/dabudian-android/releases/tag/v2.0.0",
+  "versionCode": 39,
+  "versionName": "2.0.1",
+  "tagName": "v2.0.1",
+  "title": "大不点 2.0.1",
+  "changelog": "· 跑步记录模式统一为「进阶点位跑」（policy=3），历史记录不再显示成「顺序跑」\n· get_config 规则解析放宽 policy 取值校验：服务端配置 2/4 等值不再让整份规则加载失败（versionCode 39）",
+  "apkName": "dabudian-2.0.1-release.apk",
+  "apkSize": 72207113,
+  "sha256": "1e7916b851ac8d35ac702b910d5590e9914f2b64c2b7de8125c21df994b15b5b",
+  "downloadUrl": "https://github.com/miaoliwen/dabudian-android/releases/download/v2.0.1/dabudian-2.0.1-release.apk",
+  "releasePageUrl": "https://github.com/miaoliwen/dabudian-android/releases/tag/v2.0.1",
   "forceUpdate": false
 }
