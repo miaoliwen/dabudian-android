@@ -1,13 +1,13 @@
 {
-  "versionCode": 39,
-  "versionName": "2.0.1",
-  "tagName": "v2.0.1",
-  "title": "大不点 2.0.1",
-  "changelog": "· 跑步记录模式统一为「进阶点位跑」（policy=3），历史记录不再显示成「顺序跑」\n· get_config 规则解析放宽 policy 取值校验：服务端配置 2/4 等值不再让整份规则加载失败（versionCode 39）",
-  "apkName": "dabudian-2.0.1-release.apk",
-  "apkSize": 72207113,
-  "sha256": "1e7916b851ac8d35ac702b910d5590e9914f2b64c2b7de8125c21df994b15b5b",
-  "downloadUrl": "https://github.com/miaoliwen/dabudian-android/releases/download/v2.0.1/dabudian-2.0.1-release.apk",
-  "releasePageUrl": "https://github.com/miaoliwen/dabudian-android/releases/tag/v2.0.1",
+  "versionCode": 40,
+  "versionName": "2.0.2",
+  "tagName": "v2.0.2",
+  "title": "大不点 2.0.2",
+  "changelog": "· 配速/步频边界各留 2 秒 / 1 步复算余量：3'30\"、10'00\" 等边界值不再被服务端判「配速异常」\n· 提交闸门改用刚拉取的学校规则现场复算，学校收紧的配速/步频带不再漏放\n· 新增上报体自检：按服务端同一口径复算 speed / avgStepFreq，越界本地中止并给出精确原因\n· UI 显示可提交区间，快捷配速档位越界自动禁用，步频滑杆钳到学校带内（versionCode 40）",
+  "apkName": "dabudian-2.0.2-release.apk",
+  "apkSize": 72207109,
+  "sha256": "855e44c906642e4bfbea535c7af35ab79a0a416e47702f2d16237da041a32510",
+  "downloadUrl": "https://github.com/miaoliwen/dabudian-android/releases/download/v2.0.2/dabudian-2.0.2-release.apk",
+  "releasePageUrl": "https://github.com/miaoliwen/dabudian-android/releases/tag/v2.0.2",
   "forceUpdate": false
 }
