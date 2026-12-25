@@ -1,13 +1,13 @@
 {
-  "versionCode": 40,
-  "versionName": "2.0.2",
-  "tagName": "v2.0.2",
-  "title": "大不点 2.0.2",
-  "changelog": "· 配速/步频边界各留 2 秒 / 1 步复算余量：3'30\"、10'00\" 等边界值不再被服务端判「配速异常」\n· 提交闸门改用刚拉取的学校规则现场复算，学校收紧的配速/步频带不再漏放\n· 新增上报体自检：按服务端同一口径复算 speed / avgStepFreq，越界本地中止并给出精确原因\n· UI 显示可提交区间，快捷配速档位越界自动禁用，步频滑杆钳到学校带内（versionCode 40）",
-  "apkName": "dabudian-2.0.2-release.apk",
-  "apkSize": 72207109,
-  "sha256": "855e44c906642e4bfbea535c7af35ab79a0a416e47702f2d16237da041a32510",
-  "downloadUrl": "https://github.com/miaoliwen/dabudian-android/releases/download/v2.0.2/dabudian-2.0.2-release.apk",
-  "releasePageUrl": "https://github.com/miaoliwen/dabudian-android/releases/tag/v2.0.2",
+  "versionCode": 41,
+  "versionName": "2.1.0",
+  "tagName": "v2.1.0",
+  "title": "大不点 2.1.0 测试版",
+  "changelog": "本次为 2.1.0 测试版（非强制更新，可按需选择升级）：\n· 新增端上弹性定时提交功能（默认关闭）：位于「我的 → 设置 → 定时提交」，需阅读并确认相关风险后手动开启\n· 内置四道防风控与防重护栏：触发时间随机抖动、公里数/配速/步频合规微扰、本地与远端当日去重、遗留断点与手动上报互斥保护\n· 新增运行前只读自检（仅校验不提交）、执行结果通知、最近 15 条执行记录及电池优化白名单引导\n· 收口 rrid 回执早落盘、对账续传、提交后旁路心跳及首页记录归属校验（versionCode 41）",
+  "apkName": "dabudian-2.1.0-release.apk",
+  "apkSize": 72372648,
+  "sha256": "2392439f77aa3f174d1026c33d83b819cd64b38517a4fd3a872a6256117f0279",
+  "downloadUrl": "https://github.com/miaoliwen/dabudian-android/releases/download/v2.1.0/dabudian-2.1.0-release.apk",
+  "releasePageUrl": "https://github.com/miaoliwen/dabudian-android/releases/tag/v2.1.0",
   "forceUpdate": false
 }
